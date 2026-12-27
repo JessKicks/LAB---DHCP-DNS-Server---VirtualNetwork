@@ -115,6 +115,9 @@ The first edit left no `ip-address` entry, so the whole file `/etc/kea/kea-dhcp4
 
 Result: the client shows 192.168.50.20, which is inside the subnet and outside the pool.
 
+<img width="1326" height="901" alt="Screenshot 2026-12-26 at 5 56 55 PM" src="https://github.com/user-attachments/assets/d688c838-1fea-44e3-8cc5-0a56a1fdf32c" />
+
+
 ## Next Lab
 
 Create the `lab.test` zone in BIND, then test with:
